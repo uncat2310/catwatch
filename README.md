@@ -4,7 +4,7 @@
 
 **温暖的自托管导航页，顺便替你盯着每一个服务**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Node.js Version](https://img.shields.io/badge/Node.js-18%2B-brightgreen.svg)](https://nodejs.org)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ed.svg)](https://www.docker.com/)
 
@@ -411,6 +411,6 @@ catwatch/
 
 欢迎提交 Issue 与 Pull Request。提交前请运行 `npm run check`。
 
-## 📄 开源许可证
+## 📄 许可证
 
-本项目基于 [MIT License](LICENSE) 协议开源。
+本项目采用 [MITNC-1.0](LICENSE) 许可证。
